@@ -13,7 +13,7 @@
 
 body {
   font-family: 'Poppins', sans-serif;
-  background-color: #0f0f13;
+  background-color: #101742;
   color: #ffffff;
   min-height: 100vh;
   display: flex;
@@ -62,3 +62,173 @@ body {
   text-decoration: none;
   font-size: 15px;
 }
+
+h1 {
+    font-size: 2.5rem;    /* Era: 48px, ahora ~40px pero escalable */
+    margin-bottom: 1rem;  /* Era: 20px, ahora ~16px pero escalable */
+}
+
+.bio {
+    font-size: 1rem;      /* Tamaño base legible */
+    line-height: 1.5;     /* Espaciado entre líneas (sin unidad = relativo) */
+}
+
+.container {
+    width: 90%;           /* Ocupa 90% del ancho disponible */
+    max-width: 600px;     /* Pero nunca más de 600px */
+    margin: 0 auto;       /* Centrado horizontal */
+    padding: 2rem;        /* Espacio interno en rem */
+}
+
+.hero {
+    min-height: 100vh;    /* Mínimo: toda la altura de la ventana */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'poppins',sans-serif; /* tu fuente aquí */;
+    font-size: 1rem;
+    line-height: 1.6;
+    background-color: #101742;
+    color: #ffffff;/* tus colores aquí */
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem;
+    min-height: 100vh;
+
+    /* Centra el contenido verticalmente */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.bio {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.link {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 0.5rem;
+    background-color:lightsteelblue ;
+    color:royalblue;/* tus colores aquí */
+}
+
+/* ========================================
+   RESPONSIVE: Tablets y Desktop (768px+)
+   ======================================== */
+
+@media (min-width: 768px) {
+
+    .container {
+        /* En pantallas grandes, podemos usar más espacio */
+        max-width: 500px;
+    }
+
+    h1 {
+        /* Título más grande en desktop */
+        font-size: 2.5rem;
+    }
+
+    .link {
+        /* Efecto hover solo en desktop (móvil no tiene hover) */
+        transition: transform 0.2s ease;
+    }
+
+    .link:hover {
+        transform: scale(1.02);
+    }
+}
+
+/* MÓVIL (base): */
+h1 {
+    font-size: 2rem;
+}
+
+/* DESKTOP (sobrescribe si >= 768px): */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 2.5rem;  /* Este gana en desktop */
+    }
+}
+
+@media (min-width: 768px) {
+
+    /* ¿Más espacio entre elementos? */
+    .link {
+        margin-bottom: 1.25rem;
+    }
+
+    /* ¿Foto de perfil más grande? */
+    .profile-img {
+        width: 150px;
+        height: 150px;
+    }
+
+    /* ¿Bio con ancho máximo para legibilidad? */
+    .bio {
+      max-width: 400px;
+    }
+  }
+
+
+  @media (min-width: 1200px){
+    .link {
+        margin-bottom: 1.25rem;
+    }
+
+    .profile-img {
+        width: 250px;
+        height: 250px;
+    }
+  }
+
+  @media(orientation: portrait) {
+  }
+
+  @media (orientation: landscape) {
+}
+    
+
+/* claro */
+  @media (prefers-color-scheme: light) {
+    body{ 
+        background-color: white;
+        color:black ;
+    }
+  }
+
+  /* oscuro  */
+  @media(prefers-color-scheme: dark) {
+    body {
+        background-color:#101742;
+        color: white;
+    }
+    
+  }

@@ -35,3 +35,6 @@ mylinks/
 
 ---
 
+
+se cambio el color de fondo. 
+se agrego foto de perfil.
